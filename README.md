@@ -210,4 +210,4 @@ prisma/
 - Mark client-only components with `"use client"`.
 - Protect both pages and server actions for authenticated or admin operations.
 - Re-run `pnpm prisma generate` after changing `prisma/schema.prisma`.
-- Restart the development server after environment-variable changes.
+- Restart the development server after environment-variable changes..
