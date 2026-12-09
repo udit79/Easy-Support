@@ -1,4 +1,5 @@
 # Easy Support
+https://github.com/user-attachments/assets/8e53bba1-e86c-461b-aa37-0d0df6b95bed
 
 Easy Support is an AI-powered support chat application built with Next.js 16, React 19, Prisma, PostgreSQL, Better Auth, OpenAI Agents SDK, and TanStack Query.
 
